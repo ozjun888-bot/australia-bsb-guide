@@ -1,220 +1,119 @@
----
-title: BSB Lookup Australia – Fast BSB Search Tool
-description: Use a fast and accurate BSB lookup tool to search, check, and verify BSB numbers across Australian banks.
----
+# BSB Lookup Australia - Free BSB Number Search Tool
 
-# I Didn’t Realise How Painful BSB Lookup Was — Until I Found This
+Finding the right BSB number shouldn't be hard. Whether you're setting up a bank transfer, verifying payment details, or just trying to figure out which branch a BSB belongs to — **[BSB Lookup](https://bsblookup.au)** is a free, fast tool built for exactly that.
 
-If you’ve ever tried to do a **BSB lookup** in Australia, you probably know the frustration.
+No sign-ups. No ads. Just search and get your answer.
 
-At first, I thought it would be simple. Just search something like:
-
-- bsb lookup  
-- bsb search  
-- bsb number search  
-- bsb lookup australia  
-
-And get the answer instantly.
-
-But reality was very different.
+**Try it now:** [bsblookup.au](https://bsblookup.au)
 
 ---
 
-## 😩 The Real Pain of Finding a BSB Number
+## What Can You Do With BSB Lookup?
 
-I remember needing to verify a payment urgently.  
-All I had was a BSB number and I needed to:
+### Search by BSB Number
 
-- check if it was correct  
-- find the bank  
-- confirm the branch  
+Already have a BSB number and want to know which bank and branch it belongs to? Just type it in.
 
-So I searched:
+For example, some of the most searched BSB numbers in Australia:
 
-- bsb lookup  
-- bsb search australia  
-- bsb number lookup  
+| BSB Number | Bank | Link |
+|---|---|---|
+| 923-100 | ING Direct | [Look up 923-100](https://bsblookup.au/bsb/923-100/) |
+| 112-879 | St.George Bank | [Look up 112-879](https://bsblookup.au/bsb/112-879/) |
+| 484-799 | Suncorp | [Look up 484-799](https://bsblookup.au/bsb/484-799/) |
+| 633-000 | Bendigo Bank | [Look up 633-000](https://bsblookup.au/bsb/633-000/) |
+| 182-182 | Macquarie Bank | [Look up 182-182](https://bsblookup.au/bsb/182-182/) |
+| 062-948 | Commonwealth Bank | [Look up 062-948](https://bsblookup.au/bsb/062-948/) |
+| 014-111 | ANZ | [Look up 014-111](https://bsblookup.au/bsb/014-111/) |
+| 083-004 | NAB | [Look up 083-004](https://bsblookup.au/bsb/083-004/) |
 
-And what I got was…
+Each BSB page shows the bank name, branch address, and state — everything you need before making a transfer.
 
-- outdated pages  
-- incomplete or inconsistent data  
-- confusing layouts  
-- or sometimes no results at all  
+### Search by Bank Name
 
-Sometimes I had to:
+Don't have a BSB number yet? You can browse all BSB numbers for a specific bank:
 
-- open multiple websites  
-- compare different results  
-- manually verify the BSB number  
+- [Commonwealth Bank (CBA) BSB Numbers](https://bsblookup.au/bank/cba/) — Australia's most searched bank for BSB
+- [ANZ BSB Numbers](https://bsblookup.au/bank/anz/)
+- [Westpac BSB Numbers](https://bsblookup.au/bank/wbc/)
+- [NAB BSB Numbers](https://bsblookup.au/bank/nab/)
+- [ING BSB Numbers](https://bsblookup.au/bank/ing/)
+- [St George BSB Numbers](https://bsblookup.au/bank/sgp/)
+- [Bank of Queensland (BOQ) BSB Numbers](https://bsblookup.au/bank/bql/)
+- [Suncorp BSB Numbers](https://bsblookup.au/bank/met/)
+- [Macquarie Bank BSB Numbers](https://bsblookup.au/bank/mbl/)
+- [Bendigo Bank BSB Numbers](https://bsblookup.au/bank/bbl/)
+- [UBank BSB Numbers](https://bsblookup.au/search?q=UBank)
+- [Teachers Mutual Bank BSB Numbers](https://bsblookup.au/bank/tcu/)
+- [Beyond Bank BSB Numbers](https://bsblookup.au/bank/byb/)
+- [Bankwest BSB Numbers](https://bsblookup.au/bank/bwa/)
 
-For something that should take 5 seconds, it easily turned into 10–15 minutes.
+Each bank page lists all branches with their BSB numbers, so you can find the right one by location.
 
----
+### Browse by State
 
-## 🤯 Bank-Specific BSB Search Is Even Worse
+You can also narrow down BSB numbers by state if you're looking for a branch in a specific area:
 
-Things get more complicated when searching for specific banks.
-
-For example:
-
-- commbank bsb  
-- commonwealth bank bsb  
-- anz bsb  
-- ing bsb  
-- westpac bsb number  
-
-The results are often:
-
-- inconsistent  
-- outdated  
-- missing branch details  
-
-And if you search specific numbers like:
-
-- bsb 062000  
-- bsb 923100  
-- bsb 112879  
-
-Most websites struggle to provide clear and reliable results.
+[Browse BSB numbers by state](https://bsblookup.au/state/)
 
 ---
 
-## 💡 Then I Found a Proper BSB Lookup Tool
+## What is a BSB Number?
 
-That’s when I found:
+BSB stands for **Bank State Branch**. It's a 6-digit code used in Australia to identify a specific bank branch. Every time you make a domestic bank transfer, you need two things: the BSB number and the account number.
 
-👉 https://bsblookup.au/
+The format is `XXX-YYY`:
+- First 2-3 digits → the bank
+- Remaining digits → the branch
 
-And everything changed.
+For a full explanation of how BSB numbers work, how to find yours, and what to do if you enter the wrong one, check out our detailed guide:
 
----
-
-## ✨ A Better Way to Do BSB Lookup
-
-### 1️⃣ Fast and Accurate BSB Lookup
-
-Whether you search:
-
-- bsb lookup  
-- bsb finder  
-- bsb checker  
-- bank bsb lookup  
-
-Or enter a full BSB number directly,
-
-You get results instantly.
+**[What is a BSB Number? — Complete Guide](https://bsblookup.au/what-is-bsb/)**
 
 ---
 
-### 2️⃣ Supports Both Search Behaviours
+## Why I Built This
 
-A good bsb lookup tool should support:
+I live in Australia and got tired of BSB lookup sites that are slow, cluttered with ads, or show outdated information. So I built [BSB Lookup](https://bsblookup.au) as a simple tool that does one thing well — helps you find BSB details quickly.
 
-**General search**
-- bsb lookup australia  
-- bsb search  
-- search bank bsb  
+The database covers **all Australian banks and branches** with over 16,000 BSB numbers, and it's kept up to date.
 
-**Exact BSB number search**
-- bsb 923100  
-- bsb 062000  
-- bsb 633000  
+## Features
 
-This tool handles both seamlessly.
+- **Instant search** — results as you type, no page reloads
+- **Covers all banks** — from the Big 4 (CBA, ANZ, Westpac, NAB) to credit unions and smaller banks
+- **Clean and fast** — no pop-ups, no sign-ups, works great on mobile
+- **16,000+ BSB numbers** — the complete Australian BSB directory
 
 ---
 
-### 3️⃣ Covers All Major Australian Banks
+## Common Questions
 
-You can easily search:
+**How do I find my BSB number?**
 
-- Commonwealth Bank BSB  
-- ANZ BSB  
-- ING BSB  
-- Westpac BSB  
-- NAB BSB  
+The quickest way is to search on [bsblookup.au](https://bsblookup.au) by bank name or branch location. You can also find it on your bank statement, in your banking app, or on your debit card.
 
-And also smaller banks like:
+**Can I search BSB numbers for free?**
 
-- Bendigo Bank  
-- BOQ  
-- Teachers Mutual  
+Yes. [BSB Lookup](https://bsblookup.au) is completely free with no registration required.
 
-Everything in one place.
+**What banks are covered?**
 
----
+All Australian banks, credit unions, and building societies — including [Commonwealth Bank](https://bsblookup.au/bank/cba/), [ANZ](https://bsblookup.au/bank/anz/), [Westpac](https://bsblookup.au/bank/wbc/), [NAB](https://bsblookup.au/bank/nab/), [ING](https://bsblookup.au/bank/ing/), [Macquarie](https://bsblookup.au/bank/mbl/), [Suncorp](https://bsblookup.au/bank/met/), [Bendigo Bank](https://bsblookup.au/bank/bbl/), and many more.
 
-### 4️⃣ Clean and Easy to Use
+**What's the most searched BSB number in Australia?**
 
-Compared to many bsb search tools, this one:
-
-- loads quickly  
-- has a simple interface  
-- shows exactly what you need  
-
-No unnecessary complexity.
+[923-100 (ING Direct)](https://bsblookup.au/bsb/923-100/) — it gets over 8,000 searches per month, likely because ING uses a single BSB for all customers.
 
 ---
 
-## 😌 The Difference It Makes
+## Links
 
-Before:
-
-- searching "bsb lookup" → confusing results  
-- using "bsb number search" → unreliable data  
-- verifying payments → stressful  
-
-Now:
-
-- search once  
-- get accurate results  
-- complete your task quickly  
+- **Website:** [bsblookup.au](https://bsblookup.au)
+- **BSB Search:** [Search any BSB number](https://bsblookup.au)
+- **What is BSB:** [Complete BSB guide](https://bsblookup.au/what-is-bsb/)
+- **All Banks:** [Browse by bank](https://bsblookup.au/bank/)
 
 ---
 
-## 🔍 Why a Reliable BSB Lookup Matters
-
-BSB numbers are essential in Australia for:
-
-- bank transfers  
-- payroll  
-- invoice payments  
-- reconciliation  
-
-Using an incorrect BSB can lead to:
-
-- failed transactions  
-- delays  
-- manual corrections  
-
-That’s why having a reliable **bsb lookup tool** is critical.
-
----
-
-## 🧭 Try a Better BSB Lookup Experience
-
-If you are searching for:
-
-- bsb lookup  
-- bsb search  
-- bsb check  
-- bsb finder  
-- bsb number lookup  
-- bsb lookup australia  
-
-Then this is worth trying:
-
-👉 https://bsblookup.au/
-
----
-
-## ❤️ Final Thoughts
-
-I didn’t expect something as simple as a **BSB lookup** to be so frustrating.
-
-And I definitely didn’t expect to feel relieved after finding a tool that actually works.
-
-Sometimes the best tools are the ones that:
-
-👉 remove friction you didn’t even realise was slowing you down
+*Built in Australia, for Australians.*
